@@ -1,7 +1,7 @@
 <u><b>formloco Micro Services</b></u><br>
 Micro services are NodeJS/Express middleware, each one has its own server file named for the area of focus, each server runs on its own port. Each port is referenced by a `URL` name on the NGINX reverse proxy server. Each `URL` name has a matching entry in the production environment Angular frontend.
 
-Here is an example environment file, replace hash-tags with your domain.
+Here is the formloco prodduction environment file with the pinKeySecret masked.
 
 ```
 
@@ -23,7 +23,7 @@ export const environment = {
   
   
   redirectForgotPasswordUrl:  'https://form369.formloco.com/O451fd2702f54a00b1007f6e80b32e45',
-  pinKeySecret: 'supersecret'
+  pinKeySecret: '#########'
 
 }
 
@@ -40,7 +40,9 @@ The micro-services folder contains the following files and folders.
 * `form` – tenant and template forms json form CRUD services
 * `http-server` - tenant static file storage and hosting
 * `swagger` – serves swagger documents for form CRUD operations
-* `owner` – CRUD services for user, share and sync
+* `user` – CRUD services for user
+* `share` – CRUD services for share
+* `sync` – CRUD services for sync
 
 Here is an example of the micro services running.
 
