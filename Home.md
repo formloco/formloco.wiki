@@ -16,13 +16,13 @@ If you would like to run formloco on your own infrastructure, as your own system
 2.	NodeJS micro services
 3.	PostgreSQL database
 
-For more information check out https://github.com/formloco/form369/wiki/Deployment.
+For more information check out https://github.com/formloco/wiki/Deployment.
 
 <u><b>Software Development Kit</b></u><br>
-Customize and rebrand formloco as your own. For more information check out https://github.com/formloco/form369/wiki/SDK.
+Customize and rebrand formloco as your own. For more information check out https://github.com/formloco/wiki/SDK.
 
 <u><b>Micro Services</b></u><br>
-The app uses several micro services based on area of functionality. For example, there is an API micro service, and another one for authentication, etc. For more information check out https://github.com/formloco/micro-services/wiki.
+The app uses several micro services based on area of functionality. For example, there is an API micro service, and another one for authentication, etc. For more information check out https://github.com/formloco/micro-services/.
 
 <u><b>Security</b></u><br>
 The security model focuses on protecting your important data and the means by which it is shared and accessed. 
