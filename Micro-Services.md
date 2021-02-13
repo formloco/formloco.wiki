@@ -23,7 +23,7 @@ export const environment = {
   
   
   redirectForgotPasswordUrl:  'https://form369.formloco.com/O451fd2702f54a00b1007f6e80b32e45',
-  pinKeySecret: '#########'
+  pinKeySecret: 'supersecret'
 
 }
 
