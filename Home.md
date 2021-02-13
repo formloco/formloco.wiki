@@ -22,7 +22,7 @@ For more information check out https://github.com/formloco/wiki/Deployment.
 Customize and rebrand formloco as your own. For more information check out https://github.com/formloco/wiki/SDK.
 
 <u><b>Micro Services</b></u><br>
-The app uses several micro services based on area of functionality. For example, there is an API micro service, and another one for authentication, etc. For more information check out https://github.com/formloco/micro-services/.
+The app uses several micro services based on area of functionality. For example, there is an API micro service, and another one for authentication, etc. For more information check out https://github.com/formloco/formloco/wiki/Micro-Services.
 
 <u><b>Security</b></u><br>
 The security model focuses on protecting your important data and the means by which it is shared and accessed. 
