@@ -18,8 +18,8 @@ If you would like to run formloco on your own infrastructure, as your own system
 
 For more information check out https://github.com/formloco/wiki/Deployment.
 
-<u><b>Software Development Kit</b></u><br>
-Customize and rebrand formloco as your own. For more information check out https://github.com/formloco/wiki/SDK.
+<u><b>Software Development Guide</b></u><br>
+Customize and rebrand formloco as your own. For more information check out https://github.com/formloco/formloco/wiki/Software-Development-Guide.
 
 <u><b>Micro Services</b></u><br>
 The app uses several micro services based on area of functionality. For example, there is an API micro service, and another one for authentication, etc. For more information check out https://github.com/formloco/formloco/wiki/Micro-Services.
@@ -38,7 +38,7 @@ All data requests sent to the API endpoints require a valid token. Tokens are ob
 * Forms shared by link are issued a temporary token.
 * Once signed in a temporary token can be issued by clicking on the `Token` button.
 
-Each registered user `Owner`, receives a `Tenant` database that is independent from other `Tenant's`. For more information check out https://github.com/formloco/form369/wiki/SDK
+Each registered user `Owner`, receives a `Tenant` database that is independent from other `Tenant's`. For more information check out https://github.com/formloco/formloco/wiki/Software-Development-Guide
 
 <u><b>Documented API</b></u><br>
 When a form is published, the form itself can be shared and launched. In addition each form comes with its own unique API that can be accessed through any REST tool. The API is documented using Swagger.
