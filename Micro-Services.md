@@ -4,23 +4,26 @@ Micro services are NodeJS/Express middleware, each one has its own server file n
 Here is an example environment file, replace hash-tags with your domain.
 
 ```
+
 export const environment = {
   production: true,
-  authUrl:      'https://#########.com/auth/',
-  ownerUrl:      'https://#########.com/owner/',
-  apiUrl:       'https://#########.com/api/',
-  formUrl:      'https://#########.com/form/',
-  fileUrl:      'https://#########.com/file/',
-  emailUrl:     'https://#########.com/email/',
-  connectorUrl: 'https://#########.com/connector/',
-  swaggerUrl:   'https://#########.com/api/docs/',
-  staticUrl:    'https://#########.com/static/',
-  linkUrl:      'https://#########.com/',
-  templateUrl:  'https://#########.com/template/',
+  authUrl:      'https://bluerockmicro.com/auth/',
+  userUrl:      'https://bluerockmicro.com/user/',
+  shareUrl:     'https://bluerockmicro.com/share/',
+  syncUrl:      'https://bluerockmicro.com/sync/',
+  apiUrl:       'https://bluerockmicro.com/api/',
+  formUrl:      'https://bluerockmicro.com/form/',
+  fileUrl:      'https://bluerockmicro.com/file/',
+  emailUrl:     'https://bluerockmicro.com/email/',
+  connectorUrl: 'https://bluerockmicro.com/connector/',
+  swaggerUrl:   'https://bluerockmicro.com/api/docs/',
+  staticUrl:    'https://bluerockmicro.com/static/',
+  linkUrl:      'https://form369.formloco.com/',
+  templateUrl:  'https://bluerockmicro.com/template/',
   
   
-  redirectForgotPasswordUrl:  'https://form369.formloco.com/#########################################',
-  pinKeySecret: '#########'
+  redirectForgotPasswordUrl:  'https://form369.formloco.com/O451fd2702f54a00b1007f6e80b32e45',
+  pinKeySecret: 'supersecret'
 
 }
 
