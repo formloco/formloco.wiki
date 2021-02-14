@@ -1,3 +1,36 @@
+The formloco drag-n-drop designer contains these component types: `Form Controls, IoT Widgets, Conneectors and Micro Apps`. All forms addhere to the same `JSON` structure.
+
+```
+{
+  "id": ...,
+  "form_id": "...",
+  "tenant_id": "...",
+  "form": {
+    "name": "...",
+    "labels": "...",
+    "columns": "...",
+    "details": "...",
+    "controls": "...",
+    "pin": "...",
+    "date_last_access": "...",
+    "date_created": "...",
+    "date_archived": null,
+  "user_created": {
+    "email": "...",
+    "date_created": "..."
+  },
+  "user_updated": {
+    "email": "...",
+    "last_name": "...",
+    "first_name": "..."
+  },
+  "is_data": false,
+  "is_published": true,
+  "user_archived": null
+}
+
+```
+
 For forms that have many checkboxes or radio buttons, it might be faster to edit the form with Visual Studio or anther editor. Use the drag-n-drop studio to download a json template to your computer, edit the file directly, then import your changes to create a new form. 
 
 Here is a breakdown of the form json.
