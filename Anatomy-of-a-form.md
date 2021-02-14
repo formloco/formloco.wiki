@@ -1,4 +1,3 @@
-<u><b>Anatomy of a Form</b></u><br>
 For forms that have many checkboxes or radio buttons, it might be faster to edit the form with Visual Studio or anther editor. Use the drag-n-drop studio to download a json template to your computer, edit the file directly, then import your changes to create a new form. 
 
 Here is a breakdown of the form json.
