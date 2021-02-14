@@ -1,4 +1,4 @@
-formloco is zero to low-code project for the creation, sharing and analysis of data.
+formloco is zero to low-code project for the creation, connecting and sharing of data.
 
 Data is represented by forms. Forms can collect and display data. Forms consist of controls, connectors and IoT widgets.
 
