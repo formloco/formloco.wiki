@@ -1,4 +1,4 @@
-The formloco drag-n-drop designer contains these component types: `Form Controls, IoT Widgets, Conneectors and Micro Apps`. All forms addhere to the same `JSON` structure.
+The formloco drag-n-drop designer produces a form object that contain these component types: `Form Controls, IoT Widgets, Connectors and Micro Apps`. All forms addhere to the same `JSON` structure.
 
 ```
 {
