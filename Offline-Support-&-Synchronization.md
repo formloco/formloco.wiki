@@ -7,6 +7,9 @@ The app communicates with a local `IndexedDB` that is automatically installed th
 * List_Data - list data for select and multi-select controls.
 * Share - shared and update form json with other users.
 
+<u><b>Publish Form</b></u><br>
+Forms are stored locally in IndexedDB until they are published at which point the form structure is copied to the cloud. Forms can be un-published which will prevent the form from being acceessed by other users. When a form is un-published the form structure along with any data relating to the form is kept on the cloud.
+
 <u><b>Form & Data Synchronization</b></u><br>
 Upon sign in, `Data, Form, List, List_Data, Share` are sync'ed to the cloud. The purpose of sync'ing is to provide backup and distribution for data and form json, here is how it works.
 
@@ -19,7 +22,7 @@ Upon sign in, `Data, Form, List, List_Data, Share` are sync'ed to the cloud. The
 
 
 
-Forms are stored locally in IndexedDB until they are published at which point the form structure is copied to the cloud. Forms can be un-published which will prevent the form from being acceessed by other users. When a form is un-published the form structure along with any data relating to the form is kept on the cloud.
+
 
 
 
