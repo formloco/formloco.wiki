@@ -44,7 +44,7 @@ Each registered user `Owner`, receives a `Tenant` database that is independent f
 When a form is published, the form itself can be shared and launched. In addition each form comes with its own unique API that can be accessed through any REST tool. The API is documented using Swagger.
 
 <u><b>Offline Support with IndexedDB</b></u><br>
-The app communicates with a local `IndexedDB` that is automatically installed the first time run. This allows users to create and use formloco without creating an account or logging in. All form structures and related data is stored in indexedDB until the user logs in at which point form structures and data is synchronized to the cloud. For more information check out https://github.com/formloco/formloco/wiki/Software-Development-Guide
+The app communicates with a local `IndexedDB` that is automatically installed the first time run. This allows users to create and use formloco without creating an account or logging in. All form structures and related data is stored in indexedDB until the user logs in at which point form structures and data is synchronized to the cloud. For more information check out https://github.com/formloco/formloco/wiki/Offline-Support-&-Synchronization
 
 <u><b>Sharing & Copy Link</b></u><br>
 Both forms and data can be shared with other users. Forms exist in your form library and they can be shared from there. Alternatively, you can share your entire library.
