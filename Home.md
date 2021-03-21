@@ -43,23 +43,8 @@ Each registered user `Owner`, receives a `Tenant` database that is independent f
 <u><b>Documented API</b></u><br>
 When a form is published, the form itself can be shared and launched. In addition each form comes with its own unique API that can be accessed through any REST tool. The API is documented using Swagger.
 
-<u><b>Offline IndexedDB</b></u><br>
-The app communicates with a local `IndexedDB` that is automatically installed the first time run. The database consists of four data-stores: Data, Form, List and Share.
-
-* Data - used to store data from forms when not on line.
-* Form - form json used to launch forms.
-* List - list json used for select and multi-select controls.
-* List_Data - list data for select and multi-select controls.
-* Share - shared and update form json with other users.
-
-<u><b>Form & Data Synchronization</b></u><br>
-Upon sign in, `Data, Form, List, List_Data, Share` are sync'ed to the cloud. The purpose of sync'ing is to provide backup and distribution for data and form json, here is how it works.
-
-* Data - insert into <u>user</u> `Tenant` database, removed from local `IndexedDB`.
-* Form - insert or update (if form has data) to <u>user</u> `Tenant` database.
-* List - insert into <u>user</u> `Tenant` database, kept on local `IndexedDB`.
-* List_Data - insert or update into <u>user</u> `Tenant` database, kept on local `IndexedDB`.
-* Share - insert or update (if shared form has data) to <u>form</u> `Tenant` database.
+<u><b>Offline Support with IndexedDB</b></u><br>
+The app communicates with a local `IndexedDB` that is automatically installed the first time run. This allows users to create and use formloco without creating an account or logging in. All form structures and related data is stored in indexedDB until the user logs in at which point form structures and data is synchronized to the cloud. For more information check out https://github.com/formloco/formloco/wiki/Software-Development-Guide
 
 <u><b>Sharing & Copy Link</b></u><br>
 Both forms and data can be shared with other users. Forms exist in your form library and they can be shared from there. Alternatively, you can share your entire library.
