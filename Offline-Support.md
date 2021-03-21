@@ -1,1 +1,1 @@
-Froms are stored locally in InddexedDB until they are published at which point the form structure is copied to the cloud.
+Forms are stored locally in IndexedDB until they are published at which point the form structure is copied to the cloud.
