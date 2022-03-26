@@ -6,17 +6,7 @@ Controls, connectors and IoT widgets are put on the form canvas using the drag-n
 
 Connectors are used to connect forms to other data providers such as QuickBooks, Xero, Microsoft Business Central and many others. Connectors also have actions that allow for workflow that executes on form submission.
 
-<u><b>formloco Usage Scenarios</b></u><br>
-If you need three active forms or less, or you only need to use your forms from time-to-time, running the `FREE` plan is a good option.
-
-If you manage lots of forms and need to get up and running fast, the `Enterprise` plan is an option. Data can be migrated to your own database in the future if required.
-
-If you would like to run formloco on your own infrastructure, as your own system, you need to deploy three things.
-1.	Angular frontend
-2.	NodeJS micro services
-3.	PostgreSQL database
-
-For more information check out https://github.com/formloco/wiki/Deployment.
+formloco can run anywhere. For more information check out https://github.com/formloco/wiki/Deployment.
 
 <u><b>Software Development Guide</b></u><br>
 Customize and rebrand formloco as your own. For more information check out https://github.com/formloco/formloco/wiki/Software-Development-Guide.
